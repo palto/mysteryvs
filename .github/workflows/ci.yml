@@ -9,10 +9,11 @@ jobs:
   verify:
     name: Verify
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     env:
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v7
 
@@ -24,6 +25,11 @@ jobs:
       - run: npm ci
 
       - run: npm run verify
+
+      - name: Authenticate Vercel CLI
+        uses: vercel/authenticate-cli-action@v1.0.0
+        with:
+          team: ${{ vars.VERCEL_ORG_ID }}
 
       - run: npm run env:pull
 
