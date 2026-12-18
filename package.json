@@ -85,7 +85,7 @@
     "@tailwindcss/upgrade": "^4.3.5",
     "@types/lodash": "^4.17.28",
     "@types/node": "^24",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
