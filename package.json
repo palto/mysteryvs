@@ -13,8 +13,8 @@
     "env:pull": "npx vercel env pull --yes"
   },
   "dependencies": {
-    "@ai-sdk/mcp": "^2.0.115",
-    "@ai-sdk/react": "^4.0.201",
+    "@ai-sdk/mcp": "^2.0.119",
+    "@ai-sdk/react": "^4.0.210",
     "@blocknote/core": "^0.58.0",
     "@blocknote/react": "^0.58.0",
     "@blocknote/shadcn": "^0.58.0",
