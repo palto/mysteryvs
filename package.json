@@ -48,7 +48,7 @@
     "@streamdown/math": "^1.1.0",
     "@streamdown/mermaid": "^1.0.6",
     "@tailwindcss/typography": "^0.5.20",
-    "@tiptap/suggestion": "^3.32.2",
+    "@tiptap/suggestion": "^3.35.2",
     "@vercel/oidc": "^5.0.1",
     "ai": "^7.0.17",
     "class-variance-authority": "^0.7.1",
