@@ -46,7 +46,7 @@
     "@streamdown/cjk": "^1.0.7",
     "@streamdown/code": "^2.0.1",
     "@streamdown/math": "^1.1.0",
-    "@streamdown/mermaid": "^1.0.6",
+    "@streamdown/mermaid": "^2.0.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tiptap/suggestion": "^3.35.2",
     "@vercel/oidc": "^5.0.1",
